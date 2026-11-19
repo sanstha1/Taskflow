@@ -12,12 +12,12 @@ media/
 staticfiles/
 
 # Environment variables
-.env
 
 # IDE
-.vscode/
 .idea/
 
 # Testing
 .coverage
 .pytest_cache/
+config.bat
+node_modules
